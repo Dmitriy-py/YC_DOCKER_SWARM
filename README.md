@@ -28,3 +28,8 @@ mh5ga665prapejobtf57zcwnu *   fhm21v35igbske3p09a6   Ready     Active         Le
 vkdhmc2nka3zjpjai20yiuiyq     fhm61ga4tdvn1r05ip21   Ready     Active                          24.0.2
 3usixmsagray6cx91ee5o5tdg     fhmf00b7mgju8dgm6auj   Ready     Active                          24.0.2
 ```
+
+<img width="1920" height="1080" alt="Снимок экрана (1686)" src="https://github.com/user-attachments/assets/f834b861-8555-4767-b348-63b921c5ccca" />
+
+
+
